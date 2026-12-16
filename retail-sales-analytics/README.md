@@ -62,7 +62,7 @@ retail-sales-analytics/
 │   │   ├── geography.py        state/city scale vs. customer quality
 │   │   └── fulfillment.py      ship mode / order priority speed, Express Air ROI, account managers
 │   └── viz/
-│       ├── style.py            validated palette (see dataviz skill), shared matplotlib rcParams
+│       ├── style.py            validated palette, shared matplotlib rcParams
 │       └── plotting.py         one function per chart, fixed entity->color maps
 ├── scripts/run_analysis.py     end-to-end: load -> compute every metric -> render charts ->
 │                                write results/headline_numbers.json

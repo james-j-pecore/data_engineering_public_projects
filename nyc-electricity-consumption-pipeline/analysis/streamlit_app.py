@@ -2,7 +2,7 @@
 (read-only) and renders the NYC electricity consumption/cost dashboard.
 
 Chart styling follows the same design-token system as the sibling
-spotify-dbt-analytics-pipeline app (see dataviz skill references/palette.md):
+spotify-dbt-analytics-pipeline app:
 single-hue-per-series for one-measure charts, fixed categorical hue order
 (never cycled) whenever more than one entity is compared, and a legend
 whenever 2+ series appear on one chart.
@@ -18,7 +18,7 @@ import streamlit as st
 
 DUCKDB_PATH = Path(__file__).resolve().parent.parent / "data" / "nyc_electricity.duckdb"
 
-# Design tokens — see dataviz skill references/palette.md for the full system.
+# Design tokens
 SURFACE = "#fcfcfb"
 GRIDLINE = "#e1e0d9"
 AXIS_LINE = "#c3c2b7"

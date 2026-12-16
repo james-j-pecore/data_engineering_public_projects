@@ -1,7 +1,6 @@
 """Shared matplotlib style: validated categorical/sequential/status palette
 (light mode, since charts are static PNGs embedded in a GitHub README), fixed
-hue order, thin marks, minimal chrome. See the dataviz skill's
-references/palette.md for the source values and validation.
+hue order, thin marks, minimal chrome.
 """
 
 from __future__ import annotations

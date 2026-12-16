@@ -1,0 +1,41 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  financial-signals:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ai-financial-signals-pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas numpy scikit-learn xgboost pytest
+      - run: pytest
+
+  spotify-sample-pipeline:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: spotify-dbt-analytics-pipeline
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt pytest
+      - run: pytest
+      - name: Load sample data (no Spotify credentials)
+        run: python -m scripts.seed_sample_data
+      - name: Build and test dbt models
+        working-directory: spotify-dbt-analytics-pipeline/dbt_project
+        run: dbt build --profiles-dir .
