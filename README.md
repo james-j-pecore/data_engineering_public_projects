@@ -25,6 +25,23 @@ They use public, personal, or simulated data and do not contain proprietary comp
 
 ## Featured Projects
 
+### [Retail Sales Analytics](./retail-sales-analytics)
+
+A business-question-driven analysis of a synthetic 5,000-line-item retail transaction dataset, decomposing revenue into profitability, customer value, seasonality, geography, and fulfillment operations.
+
+**Key features:**
+- Recomputes every financial metric from primitives (cost, price, quantity, discount %) after showing the dataset's own supplied subtotal/total columns don't reconcile with unit economics on 99% of rows
+- Full metrics suite: category profitability, discount-depth correlation, RFM customer segmentation, Pareto revenue concentration, year-over-year growth decomposition, geographic scale vs. customer quality, and fulfillment-speed testing
+- Renders a validated, accessibility-checked chart set summarizing each finding
+
+**Business value:** Demonstrates recomputing financial ground truth before analysis rather than trusting supplied aggregate fields, and decomposing a headline metric (e.g. revenue growth) into its underlying drivers instead of reporting it at face value. Headline finding: discount depth shows no measurable relationship to basket size or margin (|r| ≤ 0.02 on every measure), and two consecutive years grew revenue for structurally opposite reasons (more customers vs. bigger baskets).
+
+**Technologies:** Python, pandas, matplotlib
+
+<img src="retail-sales-analytics/images/01_category_revenue_margin.png" alt="Retail revenue and margin by product category" width="700">
+
+---
+
 ### [Spotify Analytics Pipeline](./spotify-dbt-analytics-pipeline)
 
 An end-to-end analytics pipeline that transforms Spotify library and playlist data into structured datasets and interactive reporting.
@@ -41,6 +58,8 @@ An end-to-end analytics pipeline that transforms Spotify library and playlist da
 
 <img src="spotify-dbt-analytics-pipeline/images/streamlit_overview.png" alt="Spotify Library Analytics dashboard overview" width="700">
 
+*Dashboard shown with the included sample library; no Spotify account is needed to run it.*
+
 ---
 
 ### [AI-Enhanced Financial Analytics Pipeline](./ai-financial-signals-pipeline)
@@ -56,9 +75,11 @@ A financial data pipeline combining market data, statistical indicators, machine
 
 **Business value:** Demonstrates how multiple data sources can be integrated into a structured analytical workflow and how machine-learning outputs can be evaluated against historical results.
 
-**Technologies:** Python, SQL, XGBoost, data visualization
+**Technologies:** Python, pandas, XGBoost, data visualization
 
-<img src="ai-financial-signals-pipeline/images/cumulative_returns.png" alt="AI meta-signal strategy vs. buy-and-hold cumulative returns" width="700">
+<img src="ai-financial-signals-pipeline/images/cumulative_returns.png" alt="Rule-based RSI/SMA strategy vs. buy-and-hold cumulative returns" width="700">
+
+*Rule-based RSI/SMA baseline vs. buy-and-hold (AAPL, one year). The baseline rarely trades, so its line is mostly flat.*
 
 ---
 
@@ -111,21 +132,6 @@ The evaluation showed that the configuration with the highest retrieval precisio
 
 ---
 
-### [Retail Sales Analytics](./retail-sales-analytics)
-
-A business-question-driven analysis of a 5,000-line-item retail transaction dataset, decomposing revenue into profitability, customer value, seasonality, geography, and fulfillment operations.
-
-**Key features:**
-- Recomputes every financial metric from primitives (cost, price, quantity, discount %) after showing the dataset's own supplied subtotal/total columns don't reconcile with unit economics on 99% of rows
-- Full metrics suite: category profitability, discount-depth correlation, RFM customer segmentation, Pareto revenue concentration, year-over-year growth decomposition, geographic scale vs. customer quality, and fulfillment-speed testing
-- Renders a validated, accessibility-checked chart set summarizing each finding
-
-**Business value:** Demonstrates recomputing financial ground truth before analysis rather than trusting supplied aggregate fields, and decomposing a headline metric (e.g. revenue growth) into its underlying drivers instead of reporting it at face value. Headline finding: discount depth shows no measurable relationship to basket size or margin (|r| ≤ 0.02 on every measure), and two consecutive years grew revenue for structurally opposite reasons (more customers vs. bigger baskets).
-
-**Technologies:** Python, pandas, matplotlib
-
----
-
 ## Technical Reference Projects
 
 ### [Cloud Platform Tool Index](./cloud-platform-tool-index)
@@ -155,7 +161,7 @@ Topics include:
 
 ---
 
-### [Machine Learning Algorithm Index](./machine-learning-algorithm-index) — In Development
+### [Machine Learning Algorithm Index](./machine-learning-algorithm-index)
 
 A structured technical reference covering commonly used machine-learning and deep-learning methods.
 
@@ -194,8 +200,7 @@ Topics include:
 - LSTMs
 - Large Language Models
 - Retrieval-Augmented Generation
-
-This project is currently under development and has not yet been published to GitHub.
+- Approximate Nearest Neighbors
 
 ---
 

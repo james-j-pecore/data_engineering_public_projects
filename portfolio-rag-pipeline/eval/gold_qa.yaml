@@ -123,7 +123,7 @@
     - "directed acyclic graph"
     - "DAG"
 
-- question: "Why is the ML train/test split in the AI-Enhanced Financial Signals Pipeline considered a known limitation?"
+- question: "How is the ML train/test split done in the AI-Enhanced Financial Signals Pipeline, and what does it avoid?"
   expected_source: ai-financial-signals-pipeline/README.md
   expected_keywords:
     - "random"

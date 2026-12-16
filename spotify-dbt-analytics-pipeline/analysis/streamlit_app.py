@@ -16,7 +16,7 @@ import streamlit as st
 
 DUCKDB_PATH = Path(__file__).resolve().parent.parent / "data" / "spotify.duckdb"
 
-# Design tokens — see dataviz skill references/palette.md for the full system.
+# Design tokens
 SERIES_1 = "#2a78d6"
 SURFACE = "#fcfcfb"
 GRIDLINE = "#e1e0d9"

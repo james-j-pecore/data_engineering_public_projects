@@ -98,6 +98,7 @@ def _refresh_token(refresh_token: str) -> dict:
 
 def get_access_token() -> str:
     """Returns a valid access token, authenticating or refreshing as needed."""
+    config.require_credentials()
     token = _load_cached_token()
 
     if token is None:
